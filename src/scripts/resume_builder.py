@@ -122,8 +122,8 @@ def markdown_to_pdf(md_file_path, pdf_file_path):
     print("PDF successfully generated with two-column layout!")
 
 def main():
-    markdown_file = './content/sample_resume_markdown.txt'
-    pdf_file = './files/Sample_Resume.pdf'
+    markdown_file = './content/resume_reyash_kadyan.txt'
+    pdf_file = './files/Reyash_Kadyan_Resume.pdf'
     markdown_to_pdf(markdown_file, pdf_file)
 
 if __name__=="__main__":

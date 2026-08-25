@@ -1,0 +1,157 @@
+# Reyash Kadyan
+0452270781 | Australia | [reyash.kadyan@gmail.com](mailto:reyash.kadyan@gmail.com) | Github | LinkedIn
+
+---
+
+## SUMMARY
+
+Reyash is an experienced Information Science professional based in Australia with a Master of Data Science, specializing in AI, machine learning, cloud computing, and business intelligence. His expertise includes solution architecture, data modeling, and statistical analysis. Known for successfully managing complex projects, he consistently delivers high-quality results on time and exceeds expectations.
+
+---
+
+## WORK EXPERIENCE
+
+### AI Specialist, Yantra Veda Pty Ltd
+**Brisbane, Queensland** | 03/2025 - Present
+
+**Principal Data Scientist, BHP**
+
+- Built and deployed a genetic-algorithm schedule optimiser that reduced cost and part wastage, delivering projected annual savings of +$1 million.
+- Developed multithreaded Python modules that codified maintenance domain knowledge into reproducible templates, accelerating strategy generation and reducing downtime.
+- Improved predictive accuracy by engineering LLM-derived features from unstructured maintenance logs and planner comments.
+- Designed a long-term data management framework using ER modelling and Terraform-deployed ECS workloads, enabling auditable and scalable maintenance intelligence operations.
+- Serve as the data expert across multiple product offerings within the Maintenance team under BHP's Digital Minerals Australia pillar - supporting solution design, stakeholder consulting, and technical documentation for spec-driven development, while partnering with engineers, designers, and testers on production-ready delivery, validation, and data quality.
+- Innovate AI-driven solutions - including MCP servers and forward-deployed agents - to boost operational efficiency and internal productivity, applying operational research methods and experimentation frameworks to solve maintenance planning needs across BHP sites.
+
+**Data Engineer, Virgin Australia**
+
+- Engineered ingestion and modelling of aviation data sources to support Qatar wet-lease revenue accounting, delivering governed dbt pipelines and SCD1/SCD2 datasets.
+- Designed secure, automated export pipelines that enabled timely operational and inventory insights for Qatar, improving reconciliation and optimisation workflows.
+- Built a metadata-driven RAG solution that generated business-ready table and column definitions, strengthening enterprise data discoverability and onboarding efficiency.
+- Implemented ABAC/RBAC controls using domain-based roles and service principals, providing scalable, fine-grained access management across Unity Catalog.
+- Enhanced platform governance by automating data quality checks, naming standards, and alerting through Terraform-based CI/CD patterns adopted across the data platform.
+
+### Data Partner, NAPCo (North Australian Pastoral Company)
+**Brisbane, Queensland** | 11/2024 - 03/2025
+
+- Spearheaded the technical implementation of a data lake using Azure services and developed ETL pipelines in Synapse to integrate data from APIs, on-premises, and cloud systems. Ensured data integrity through self-healing and robust automation mechanisms.
+- Introduced DevOps practices by integrating code repositories, establishing change management protocols, and fostered a culture of comprehensive documentation.
+- Collaborated with business analysts to understand cross-functional data requirements, led initiatives to refine the central data model, bridged gaps, and curated new datasets for Power BI reporting, thereby enhancing access to information across the organization.
+- Designed and implemented governance policies tailored to the organizational reporting structure, incorporating identity management with Azure Active Directory (AD) groups and dynamic access control based on business unit hierarchy.
+
+### ML Applied Scientist, DISCO
+**Brisbane, Queensland** | 04/2024 - 10/2024
+
+- Led the end-to-end development and deployment of deep learning solutions, aligning technical capabilities with business needs to enhance product offerings.
+- Benchmarked and evaluated open-source Automatic Speech Recognition (ASR) models from NVIDIA, OpenAI, Meta, and Google using PyTorch, optimizing model performance for lyric extraction and contributing to competitive AI service parity.
+- Developed a rule-based Natural Language Processing (NLP) system to address hallucination and repetition issues, improving transcription accuracy and enhancing product usability.
+- Built and deployed scalable solutions using AWS services (Lambda, ECS, ECR, SQS), enabling efficient and cost-effective inference on GPU-based machines and directly impacting product scalability.
+- Spearheaded Key Detection feature development using transfer learning on temporal and frequency-based audio features, expanding the product's AI capabilities.
+- Implemented advanced deep learning practices such as dynamic data loading, early stopping, and adaptive learning, improving model robustness and efficiency.
+- Conducted literature reviews and worked with product managers and project managers to align technical delivery with business objectives, ensuring timely feature rollouts that met market demands.
+
+### Data Scientist, Rio Tinto
+**Brisbane, Queensland** | 03/2023 - 04/2024
+
+- Developed AI solutions to enhance HR operations and employee experience, including a GPT-4-powered HR chatbot prototype using a Retrieval-Augmented Generation (RAG) pipeline, which streamlined HR-related queries and improved user engagement.
+- Optimized the analysis of bi-annual employee surveys by designing a system for topic clustering and implementing concurrent processing modules with OpenAI APIs, reducing processing time and delivering actionable insights on workplace culture and leadership to C-level executives.
+- Evaluated and integrated open-source Large Language Models (LLMs), namely Mistral and Dolly, into RAG pipelines for automating ITSM case allocations. Achieved up to 90% cost savings compared to proprietary models while matching performance.
+- Enhanced predictive analytics for employee attrition by developing machine learning models using multi-agency datasets (resourcing, rewards, productivity, safety), identifying key turnover factors and migrating workflows to Databricks for end-to-end orchestration and automation.
+- Established MLOps practices with MLflow, monitoring model training, tracking drift, automating retraining processes, and evaluating models across multiple performance metrics to ensure ongoing accuracy and effectiveness.
+- Built efficient ETL pipelines with Delta Live Tables in Databricks, processing incremental data loads from raw SAP-based ERP systems, improving data quality and availability for analytics and reporting.
+- Conducted statistical analyses to inform leadership strategies, applying hypothesis testing and other methods to survey data, providing strategic recommendations that enhanced leadership experiences and organizational culture.
+- Collaborated with cross-functional stakeholders to align data science initiatives with organizational goals, participated in strategic planning sessions, and supported the team by wrangling large datasets using PySpark.
+
+### Data & AI Consultant, Deloitte
+**Brisbane, Queensland** | 12/2021 - 03/2023
+
+- Developed and deployed advanced analytics and machine learning solutions that enhanced clients' operational efficiency and business outcomes.
+- Optimized freight service planning by creating algorithms that mapped operational constraints, maintenance schedules, and timetables, enabling strategic expansion of service capacity.
+- Built predictive models for urban parking availability, analyzing traffic and sensor data to forecast loading zone occupancy, improving delivery efficiency for clients and resulting in multi-year engagements.
+- Engineered supply chain risk management platforms by developing network algorithms and machine learning models, processing over 80,000 news articles daily to identify and classify risks. Enhanced data processing and search algorithms, reducing processing time by 83% through data deduplication and implementing a graph database in Microsoft SQL Server.
+- Led small teams, managed sprint deliveries, and oversaw solution design and cloud architecture, ensuring timely execution aligned with client objectives.
+- Transformed large-scale client data into actionable insights through feature engineering and predictive modeling, facilitating data-driven decision-making.
+- Integrated automated data ingestion and processing pipelines from multiple sources—including open-source feeds, APIs, and on-premises systems—ensuring data reliability and availability.
+- Communicated complex technical insights to stakeholders via presentations and interactive dashboards using Tableau, aiding decision-making and securing client buy-in.
+- Maintained high standards of MLOps practices, applying Agile methodologies, detailed planning, and version control to deliver robust and scalable machine learning solutions.
+
+### Data Scientist, Optimum Patient Care
+**Brisbane, Queensland** | 11/2020 - 12/2021
+
+- Automated data processing pipelines to fuel data-driven research, accelerate internal business processes, and reduce product delivery timelines.
+- Developed interactive visualizations and dashboards to deliver risk analysis reports on asthma/COPD patients, specifically for stakeholders in primary care.
+- Built and tested clinical NLP models on textual data from secondary care practitioners in respiratory care.
+- Acquired an understanding of healthcare functionalities and systems to support decision-making processes in management.
+- Utilized big data applications to collate and analyze data from multiple sources such as Electronic Health Records (EHR) and patient questionnaires.
+
+### Data Engineer, Monash University
+**Melbourne, Australia** | 03/2020 - 08/2020
+
+- Led a team in developing a scalable web application using Agile methodologies, incorporating geospatial analysis for real-time mapping of koala habitats and bushfires.
+- Designed and implemented ETL pipelines for cloud-based data storage, processing real-time data on bushfires and smoke direction.
+- Developed a REST API to deliver processed data to the front end for real-time visualization.
+- Ensured website security with SSL certifications and firewall setup, along with regular maintenance to optimize performance.
+
+### Research Assistant (Natural Language Processing), Monash University
+**Melbourne, Australia** | 01/2020 - 03/2020
+
+- Collaborated with two leading scholars in Monash University's Faculty of Information Technology to expand the benchmark Causal Inference Knowledge Base (ATOMIC), extracting commonsense knowledge from short stories using NLP techniques.
+- Trained neural network-based models in PyTorch to predict causal inferences based on this extracted data.
+- Conducted literature reviews on recent advancements in NLP and developed multiple prototype solutions, contributing to research on causal inference.
+
+---
+
+## VOLUNTEER EXPERIENCE
+
+### Student Consultant, Study Melbourne, Government of Victoria
+**Melbourne, Australia** | 02/2020 - 03/2020
+
+- Led a team of six student consultants in devising a new marketing and content strategy through in-depth qualitative and quantitative analysis of survey data.
+- Engaged regularly with stakeholders for requirements gathering and progress updates.
+- Delivered recommendations via infographics and dashboards to enhance campaign effectiveness.
+
+### President (Operations), BloodConnect Foundation
+**Delhi, India** | 09/2016 - 03/2018
+
+- Led a team of 150 volunteers to address blood shortages, contributing to 26 blood donation camps that collected 10,000 donations and saved 40,000 lives.
+- Spearheaded the nationally recognized 'Kar Ke Dekho' campaign, managing partnerships with Uber, Delhi Police, and DUSU to drive awareness initiatives.
+
+---
+
+## CERTIFICATES
+
+- **Databricks Certified ML Associate**, Databricks | 12/2023
+- **AWS Machine Learning Specialty**, Amazon Web Services | 01/2022
+- **Data Security in Healthcare**, National Institute of Health | 11/2020
+
+---
+
+## SKILLS
+
+- Artificial Intelligence (LangChain, LangGraph)
+- Big Data (Spark, Hadoop)
+- Business Intelligence (Tableau, Power BI, Shiny, D3)
+- Programming (Python, R, C++)
+- Computer Vision
+- Cloud (AWS, Azure, Databricks)
+- Data Modeling (SQL, dbt, GraphQL)
+- Deep Learning (PyTorch, TensorFlow)
+- Leadership
+- Machine Learning (Scikit-learn, XGBoost)
+- Natural Language Processing (OpenAI, Hugging Face, spaCy)
+- Predictive Modeling
+- Project Management (Jira, Confluence, Trello, Azure DevOps)
+- Statistical Analytics
+- Time Series Analytics
+
+---
+
+## EDUCATION
+
+### Master of Data Science, Monash University
+**Melbourne, Australia** | 06/2018 - 06/2020
+GPA: 3.55/4
+
+### Bachelor of Science (Honours) Mathematics, University of Delhi
+**Delhi, India** | 06/2015 - 05/2018
+GPA: 8.3/10
